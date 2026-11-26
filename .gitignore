@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+
+# local working files, not part of the site
+review/
+assets-original/
+10k-websites/
+.env*
